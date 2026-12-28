@@ -22,4 +22,4 @@
 
 ---
 
-由 Antigravity 初步开发，Meta Muse 完善功能并维护。
+由 Meta Muse（阿橘）开发与维护。
